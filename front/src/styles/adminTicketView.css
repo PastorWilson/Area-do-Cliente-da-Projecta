@@ -1,0 +1,116 @@
+.ticket-container {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  max-width: 900px;
+  margin: auto;
+}
+
+.ticket-title {
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+/* CHAT */
+
+.chat-box {
+  height: 420px;
+  overflow-y: auto;
+  background: #f5f7fb;
+  padding: 15px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* mensagens */
+
+.message {
+  max-width: 70%;
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  position: relative;
+  animation: fadeIn 0.2s ease;
+}
+
+/* cliente (esquerda) */
+.client-message {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  align-self: flex-start;
+}
+
+/* admin (direita) */
+.admin-message {
+  background: #2563eb;
+  color: white;
+  align-self: flex-end;
+}
+
+.message-user {
+  font-weight: 600;
+  font-size: 12px;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.message-date {
+  font-size: 11px;
+  opacity: 0.7;
+  margin-top: 5px;
+  display: block;
+}
+
+/* INPUT */
+
+.chat-input {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.chat-input textarea {
+  flex: 1;
+  resize: none;
+  height: 70px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.chat-input button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 0 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.chat-input button:hover {
+  background: #1d4ed8;
+}
+
+.loading {
+  padding: 20px;
+  text-align: center;
+}
+
+/* animação */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

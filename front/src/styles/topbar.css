@@ -1,0 +1,9 @@
+.bnt-logout {
+    background: #f4a024;
+    padding: 7px;
+    
+    width: 3rem;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+}
